@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mc-log-inspector"
+version = "0.1.0"
+description = "A small, dependency-free CLI tool for summarizing Minecraft server logs."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Sten Marten"}]
+keywords = ["minecraft", "server", "logs", "paper", "spigot"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+mc-log-inspector = "mc_log_inspector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
